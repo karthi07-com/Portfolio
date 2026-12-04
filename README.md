@@ -2,6 +2,9 @@
 
 Personal developer portfolio for **Kaarthikeyan B** (Software Engineer & final-year B.Tech Information Technology student at Sri Shakthi Institute of Engineering and Technology, Coimbatore).
 
+##Deployed link
+https://krthi-portfolio.vercel.app/
+
 ## Tech Stack
 
 - **Frontend:** React 19, Vite, CSS3
@@ -65,4 +68,3 @@ npm run preview
 
 Configured for static deployment on **Vercel** (`npm run build` outputs to `dist/`).
 ```
-https://krthi-portfolio.vercel.app/
