@@ -1,0 +1,138 @@
+.about-section {
+    width: 100%;
+    padding: 110px 0;
+    background: #0d100e;
+}
+
+.about-container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.section-label {
+    color: #b5f36b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 5vw, 55px);
+    letter-spacing: -2px;
+    margin-top: 15px;
+}
+
+.section-heading h2 span {
+    color: #b5f36b;
+}
+
+.section-heading>p {
+    color: #929991;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-description h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.about-description p {
+    color: #929991;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.about-details {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.detail-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 23px;
+    background: #111714;
+    border: 1px solid #ffffff12;
+    border-radius: 9px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.detail-card:hover {
+    border-color: #b5f36b70;
+    transform: translateY(-4px);
+}
+
+.detail-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b5f36b;
+    background: #b5f36b12;
+    border-radius: 8px;
+}
+
+.detail-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.detail-card span {
+    color: #b5f36b;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.detail-card h4 {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.detail-card p {
+    color: #929991;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+    .about-section {
+        padding: 80px 0;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .detail-card {
+        padding: 18px;
+        gap: 13px;
+    }
+}
