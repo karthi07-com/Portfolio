@@ -64,3 +64,4 @@ npm run preview
 ## Deployment
 
 Configured for static deployment on **Vercel** (`npm run build` outputs to `dist/`).
+https://krthi-portfolio.vercel.app/
