@@ -75,7 +75,7 @@ function About() {
                             </div>
                             <div>
                                 <span>FOCUS</span>
-                                <h4>Software Engineering &amp; Full Stack</h4>
+                                <h4>Software Developer , Software Engineering &amp; Full Stack</h4>
                                 <p>Java · C · React.js · Node.js · MySQL · MongoDB</p>
                             </div>
                         </div>
