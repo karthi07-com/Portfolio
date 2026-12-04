@@ -3,7 +3,7 @@
 Personal developer portfolio for **Kaarthikeyan B** (Software Engineer & final-year B.Tech Information Technology student at Sri Shakthi Institute of Engineering and Technology, Coimbatore).
 
 ##Deployed link
-#https://krthi-portfolio.vercel.app/
+- https://krthi-portfolio.vercel.app/
 
 ## Tech Stack
 
