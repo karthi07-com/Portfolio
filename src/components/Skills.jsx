@@ -83,7 +83,7 @@ function Skills() {
         <div className="section-heading">
           <span className="section-label">TECHNICAL ARSENAL</span>
           <h2>
-            Skills &amp; <span>Stack.</span>
+            Skills &amp; <span>Stack</span>
           </h2>
           <p>
             Languages, web technologies, databases, computer science

@@ -74,7 +74,7 @@ function Projects() {
         <div className="section-heading">
           <span className="section-label">SELECTED WORK</span>
           <h2>
-            Featured <span>Projects.</span>
+            Featured <span>Projects</span>
           </h2>
           <p>
             Full-stack MERN applications featuring REST APIs, database

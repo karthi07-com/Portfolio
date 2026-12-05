@@ -33,7 +33,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <a href="#home" className="logo">
-        KB<span>.</span>
+        KB<span></span>
       </a>
 
       <div className={`nav-links ${menuOpen ? "active" : ""}`}>
@@ -88,7 +88,6 @@ function Hero() {
 
         <h2>
           Software Engineer
-          <span className="accent-dot">.</span>
         </h2>
 
         <p className="hero-description">

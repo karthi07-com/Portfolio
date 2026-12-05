@@ -19,8 +19,6 @@ function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <a href="#home" className="footer-logo">
-              {PROFILE.shortName.replace(".", "")}
-              <span>.</span>
             </a>
             <p>
               {PROFILE.name} · {PROFILE.role}

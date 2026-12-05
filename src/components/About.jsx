@@ -15,13 +15,13 @@ function About() {
             >
                 <div className="section-heading">
                     <span className="section-label">GET TO KNOW ME</span>
-                    <h2>About <span>Me.</span></h2>
+                    <h2>About <span>Me</span></h2>
                     <p>A little about my journey and what I enjoy building.</p>
                 </div>
 
                 <div className="about-grid">
                     <div className="about-description">
-                        <h3>Engineering reliable software solutions.</h3>
+                        <h3>Engineering reliable software solutions</h3>
 
                         <p>
                             I&apos;m Kaarthikeyan B, a final-year B.Tech Information

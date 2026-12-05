@@ -60,7 +60,7 @@ function Contact() {
         <div className="section-heading">
           <span className="section-label">GET IN TOUCH</span>
           <h2>
-            Let&apos;s <span>Connect.</span>
+            Let&apos;s <span>Connect</span>
           </h2>
           <p>
             Open to Software Engineering Internships, entry-level software
