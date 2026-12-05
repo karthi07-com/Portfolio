@@ -104,7 +104,7 @@ function Hero() {
           </a>
 
           <a
-            href="/Kaarthikeyan_B-FSD.pdf"
+            href="/Kaarthikeyan_B resume.pdf"
             className="secondary-button"
             target="_blank"
             rel="noreferrer"
