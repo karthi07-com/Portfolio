@@ -29,14 +29,6 @@ const schoolEducation = [
     date: "May 2023",
     score: "Percentage: 82%",
   },
-  {
-    level: "SECONDARY SCHOOL (CLASS X)",
-    title: "Secondary School Leaving Certificate (SSLC)",
-    institution: "Sundaravel Matriculation Higher Secondary School",
-    location: "Sivakasi, Tamil Nadu, India",
-    date: "March 2021",
-    score: "Percentage: 100%",
-  },
 ];
 
 const achievements = [
