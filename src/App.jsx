@@ -10,6 +10,8 @@ import {
 } from "lucide-react";
 import { motion } from "framer-motion";
 import "./App.css";
+import Enhancements from "./components/Enhancements";
+import Highlights from "./components/Highlights";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
@@ -181,9 +183,11 @@ function Hero() {
 function App() {
   return (
     <>
+      <Enhancements />
       <Navbar />
       <main>
         <Hero />
+        <Highlights />
         <About />
         <Skills />
         <Projects />
